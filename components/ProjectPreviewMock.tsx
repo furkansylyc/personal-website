@@ -37,6 +37,7 @@ export function ProjectPreviewMock({ project }: ProjectPreviewMockProps) {
   }
 
   if (preview.kind === 'browser') {
+    const isGunes = project.slug === 'gunes-akademi';
     return (
       <div className="project-preview project-preview--browser">
         <div className="browser-mock">
@@ -47,17 +48,32 @@ export function ProjectPreviewMock({ project }: ProjectPreviewMockProps) {
               <span className="dot dot--green" />
             </div>
             <div className="browser-mock__url">
-              <span>https://ucardent.com</span>
+              <span>{isGunes ? 'https://gunesakademi.org' : 'https://ucardent.com'}</span>
             </div>
           </div>
-          <div className="browser-mock__viewport">
-            <div className="browser-mock__hero">
-              <span className="browser-mock__badge">Dental Clinic</span>
-              <h4 className="browser-mock__title">Modern Diş Sağlığı & Gülüş Tasarımı</h4>
-              <p className="browser-mock__sub">Randevu & Tedavi Bilgileri</p>
-              <div className="browser-mock__cta">Randevu Al →</div>
+          {isGunes ? (
+            <div className="browser-mock__viewport browser-mock__viewport--gunes">
+              <Image
+                src="/photos/gunes-akademi/logo.webp"
+                alt="Güneş Akademi"
+                width={480}
+                height={315}
+                className="browser-mock__gunes-logo"
+              />
+              <h4 className="browser-mock__title">Geleceğin, Güneş’le aydınlansın.</h4>
+              <p className="browser-mock__sub">Eğitim programları · Sınav başvurusu</p>
+              <div className="browser-mock__cta">Sınav Başvurusu →</div>
             </div>
-          </div>
+          ) : (
+            <div className="browser-mock__viewport">
+              <div className="browser-mock__hero">
+                <span className="browser-mock__badge">Dental Clinic</span>
+                <h4 className="browser-mock__title">Modern Diş Sağlığı & Gülüş Tasarımı</h4>
+                <p className="browser-mock__sub">Randevu & Tedavi Bilgileri</p>
+                <div className="browser-mock__cta">Randevu Al →</div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     );

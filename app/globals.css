@@ -1394,6 +1394,32 @@ a:focus-visible .arrow--diag {
   font-weight: 600;
 }
 
+/* Güneş Akademi browser preview */
+.browser-mock__viewport--gunes {
+  padding: 1.5rem 1rem;
+  background: linear-gradient(155deg, #fff 0%, #fff8ec 100%);
+}
+
+.browser-mock__gunes-logo {
+  width: 108px;
+  height: auto;
+  margin: 0 auto 0.75rem;
+  display: block;
+}
+
+.browser-mock__viewport--gunes .browser-mock__title {
+  color: #391b35;
+}
+
+.browser-mock__viewport--gunes .browser-mock__sub {
+  color: #72566e;
+}
+
+.browser-mock__viewport--gunes .browser-mock__cta {
+  background: #391b35;
+  color: #fff;
+}
+
 /* AI Mock */
 .project-preview--ai {
   width: 100%;
