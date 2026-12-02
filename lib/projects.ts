@@ -118,6 +118,73 @@ export const projects: Project[] = [
     gallery: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(en),
   },
   {
+    slug: 'gunes-akademi',
+    title: 'Güneş Akademi',
+    featured: true,
+    hue: 38,
+    logo: '/photos/gunes-akademi/icon.png',
+    mark: 'Güneş Akademi',
+    category: { en: 'Full-stack Web · EdTech', tr: 'Full-stack Web · Eğitim' },
+    platform: { en: 'Web · Desktop & mobile', tr: 'Web · Masaüstü & mobil' },
+    status: { en: 'Live in production', tr: 'Yayında ve aktif kullanımda' },
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma'],
+    fullStack: ['Next.js App Router', 'TypeScript', 'Neon PostgreSQL', 'Prisma', 'Auth.js', 'Cloudinary', 'Vercel'],
+    summary: {
+      en: 'A production-ready education website with a content management panel and an end-to-end online exam application system.',
+      tr: 'İçerik yönetim paneli ve uçtan uca online sınav başvuru sistemiyle aktif kullanımda olan bir eğitim kurumu web platformu.',
+    },
+    statement: {
+      en: 'A digital platform that connects prospective students and families with Güneş Akademi.',
+      tr: 'Öğrenci ve velileri Güneş Akademi ile buluşturan dijital bir platform.',
+    },
+    problem: {
+      en: 'The institution needed an updatable public website and a centralized way to collect and manage exam applications without relying on manual registration workflows.',
+      tr: 'Kurumun güncellenebilir bir web sitesine ve sınav başvurularını manuel kayıt süreçlerine bağımlı kalmadan tek merkezden toplayıp yönetebileceği bir sisteme ihtiyacı vardı.',
+    },
+    solution: {
+      en: 'I designed and developed a responsive full-stack website with a public-facing institutional showcase, an online exam application flow and a secure administration panel for content and application management.',
+      tr: 'Kurum vitrini, online sınav başvuru akışı ve içerik ile başvuruların yönetilebildiği güvenli yönetim panelini bir araya getiren responsive bir full-stack platform tasarladım ve geliştirdim.',
+    },
+    built: {
+      en: [
+        'Responsive institutional website with course, gallery and contact sections',
+        'Admin-editable homepage, courses and media content',
+        'Online exam applications with unique application numbers and form validation',
+        'Application review and status management through the admin panel',
+        'Authenticated admin sessions and server-side access controls',
+        'Persistent relational data with Prisma and Neon PostgreSQL',
+        'Cloudinary media uploads and gallery management',
+      ],
+      tr: [
+        'Kurslar, galeri ve iletişim bölümleriyle mobil uyumlu kurumsal web sitesi',
+        'Yönetim panelinden ana sayfa, kurs ve medya içeriklerinin düzenlenmesi',
+        'Benzersiz başvuru numarası ve form doğrulamasıyla online sınav başvurusu',
+        'Yönetim panelinden başvuruların incelenmesi ve durum yönetimi',
+        'Kimlik doğrulamalı yönetici oturumları ve sunucu taraflı erişim kontrolleri',
+        'Prisma ve Neon PostgreSQL ile kalıcı ilişkisel veri yönetimi',
+        'Cloudinary ile medya yükleme ve galeri yönetimi',
+      ],
+    },
+    challenges: {
+      en: [
+        'Keeping public content easy to update while protecting administrative operations.',
+        'Designing an application workflow with grade-specific validation and reliable persistence.',
+        'Managing uploaded media without breaking references in published content.',
+      ],
+      tr: [
+        'Yönetim işlemlerini korurken herkese açık içeriklerin kolayca güncellenmesini sağlamak.',
+        'Sınıf seviyesine göre doğrulama yapan ve kayıtları güvenilir biçimde saklayan başvuru akışı tasarlamak.',
+        'Yayınlanan içeriklerdeki referansları bozmadan yüklenen medyaları yönetmek.',
+      ],
+    },
+    result: {
+      en: 'Live at gunesakademi.org, serving the institution’s public website and exam application workflow in production.',
+      tr: 'gunesakademi.org adresinde yayında; kurumun web sitesi ve sınav başvuru süreci aktif olarak kullanılıyor.',
+    },
+    links: { live: 'https://www.gunesakademi.org/' },
+    preview: { kind: 'browser' },
+  },
+  {
     slug: 'ucardent',
     title: 'UçarDent',
     featured: true,
